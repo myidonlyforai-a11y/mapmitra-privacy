@@ -1,2 +1,2 @@
 # mapmitra-privacy
-Privacy policy for the Map Mitra : UPPCS Atlas app
+Privacy policy for the Map Mitra: Atlas & Map Game app
